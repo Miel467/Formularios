@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2_formulario1</title>
+</head>
+
+<body>
+
+    <h1>Formulario de reserva</h1>
+    <form action="" method="post">
+
+        <fieldset>
+
+            <legend> <strong>Informacion de Huespedes</strong> </legend>
+            <div>
+                <label for="Fecha">Fecha de llegada</label>
+                <input type="date" name="Fecha" id="Fecha">
+
+                <label for="Fecha">Fecha de salida</label>
+                <input type="date" name="Fecha" id="Fecha">
+            </div>
+        </fieldset>
+        <fieldset>
+
+            <legend><strong>Tipo de habitacion </strong></legend>
+            <label for="habitacion">Seleccione un Tipo</label>
+            <select name="habitacion" id="habitacion">
+                <option value=""></option>
+                <option value="Individual">Individual</option>
+                <option value="Doble">Doble</option>
+                <option value="Suite">Suite</option>
+            </select>
+            <label for="Huespedes">Numero de Huespedes</label>
+            <input type="number" name="Huespedes" id="Huespedes" min="0" max="">
+
+        </fieldset>
+        <fieldset>
+            <legend><strong>Comentarios especiales</strong></legend>
+            <label for="comentario"></label>
+            <textarea name="comentario" id="comentario" cols="5" rows="4"></textarea>
+
+        </fieldset>
+
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

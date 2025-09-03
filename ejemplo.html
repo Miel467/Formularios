@@ -17,22 +17,95 @@
 
 
 <label for="Nombre">Ingrese su Nombre</label>
-<input type="text" name="Nombre" id="Nombre">
+<input type="text" name="Nombre" id="Nombre"><br>
 
-<label for="Apellido">Ingrse su Apellido</label>
+<label for="Apellido">Ingrese su Apellido</label>
 <input type="text" name="Apellido" id="Apellido">
-
-<label for="Correo">Ingrse su Correo</label>
-<input type="email" name="Correo" id="Correo">
-
-<label for="contraseña">Ingrese la contraseña</label>
-<input type="password" name="contraseña" id="contraseña" >
 
 <label for="edad">Ingrese su edad</label>
 <input type="number" name="edad" id="edad" min="0" max="120">
 
 <label for="nacimiento">Ingrese su nacimiento</label>
 <input type="date" name="nacimiento" id="nacimiento">
+
+<label for="contraseña">Ingrese la contraseña</label>
+<input type="password" name="contraseña" id="contraseña" >
+
+
+
+<label for="comida">comida asado</label>
+<input type="radio" name="comida" id="comida" value="asado"><!--value significa valor?-->
+
+<label for="comida1">comida pizza</label>
+<input type="radio" name="comida" id="comida1" value="pizza">
+
+<label for="comida2">comia canelones</label>
+<input type="radio" name="comida" id="comida2" value="canelones">
+<!--checkbox me permite que el usuario selecciones una,ninguna o todas las opciones-->
+<label for="">patin </label>
+<input type="checkbox" name="deporte1"id=deporte1 value =patin>
+<label for="deporte2">natacion</label>
+<input type="checkco" name="deporte2" id="deporte2 " value="natacion">
+<!--paleta de colores-->
+<label for="color">paleta de colores</label>
+<input type="color" name="color" id="color" value="#00ff00">
+
+<!--subir archivos-->
+  <label for="archivo">subir archivos</label>
+  <input type="file" name="archivo" id="archivo">
+<!---->
+
+<h3>Selector de una lista desplegable</h3>
+<p>
+    Me permite elegir un elemento en una lista de opciones
+</p>
+
+<label for="cursos">cursos del CET 30</label>
+<select name="cursos" id="cursos">
+    <option value="">Sleccionar opciones</option>
+    <option value="primero">primero</option>
+    <option value="segundo">segundo</option>
+    <option value="tercero">tercero</option>
+
+</select>
+
+<h3>Texto de multiples lineas</h3>
+<p>
+    sirve para escribir mucho texto organizado en filas y columnas
+    SE utliza los atributos rows yy cols,para definir filas y columnas respectivamente utilizando valores enteros
+</p>
+<label for="comentario">Escribir un comentario</label>
+<textarea name="comentario" id="comentario" cols="20" rows="20"></textarea>
+
+<h3>
+    Envio del formulario 
+</h3>
+<input type="submit" name="enviar" >
+
+<div>
+    <input type="text" name="nombre" id="nombre" placeholder>
+
+    <!--placeholder ubica un mensaje dentro de un input.El mensaje es una instruccion para el usuario.Se ve en tono gris
+        y al complacer la entradda el valor de placeholder desaparece
+    -->
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </body>
 </html>

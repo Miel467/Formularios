@@ -1,0 +1,80 @@
+<!--Una empresa quiere un formulario de contacto para posibles clientes.
+Utilizar por lo menos una lista y párrafo.
+Debe solicitar:
+
+	Empresa del solicitante (real)
+	Página web de la empresa (real)
+	Agregar imagen que represente la empresa.
+	Asunto del mensaje
+	Mensaje detallado
+	Utilizar checkbox
+	Utilizar un selector de opciones
+	Adjuntar archivo
+	El botón Submit debe decir "Contacto"
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2_formulario2</title>
+</head>
+
+<body>
+    <img src="./access.html/Font-Samsung-Logo.jpg" alt=" logo samsung" width="170px">
+    <h1>Devoluciones de compras en internet</h1>
+
+    <form action="" method="post">
+        <fieldset>
+            <legend>
+                <h3>Por favor completa estos datos</h3>
+            </legend>
+            <div>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Nombre" required>
+
+
+                <label for="DNI">DNI</label>
+                <input type="text" name="DNI" id="DNI" placeholder="Dni"required>
+
+            </div> <br>
+  
+            <div>
+                <label for="apellido">Apellido</label>
+                <input type="text" name="apellido" id="apellido" placeholder="Apellido"required>
+
+                <label for="Telefono">Telefono</label>
+                <input type="text" name="Telefono" id="Telefono" placeholder="Telefono"required>
+            </div> <br>
+
+            <div>
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder=" email" required>
+
+                <label for="confirmar">Confirmar Email</label>
+                <input type="email" name="confirmar" id="confirmar" placeholder="Confirmar email"required>
+            </div>
+        </fieldset>
+        <fieldset>
+              <legend></legend>
+              <div>
+                  <label for="pedido">Nro del pedido</label>
+                  <input type="number" name="pedido" id="pedido">
+              </div>
+        </fieldset>
+
+
+    </form>
+
+
+
+
+
+
+
+</body>
+
+</html>
